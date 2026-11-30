@@ -257,6 +257,96 @@
       "description": "",
       "status": "",
       "file": "1001469810.mp4"
+    },
+    {
+      "id": 29,
+      "kind": "media",
+      "title": "فعالیت در کارگاه نمونه‌سازی",
+      "category": "projects",
+      "description": "",
+      "status": "",
+      "file": "arona-workshop-01.jpg"
+    },
+    {
+      "id": 30,
+      "kind": "media",
+      "title": "نشست علمی و آموزشی",
+      "category": "events",
+      "description": "",
+      "status": "",
+      "file": "arona-meeting-01.jpg"
+    },
+    {
+      "id": 31,
+      "kind": "media",
+      "title": "لحظات همکاری تیمی",
+      "category": "events",
+      "description": "",
+      "status": "",
+      "file": "arona-team-01.jpg"
+    },
+    {
+      "id": 32,
+      "kind": "media",
+      "title": "همراهان مسیر فناوری",
+      "category": "events",
+      "description": "",
+      "status": "",
+      "file": "arona-team-02.jpg"
+    },
+    {
+      "id": 33,
+      "kind": "media",
+      "title": "دورهمی دوستان و هم‌تیمی‌ها",
+      "category": "events",
+      "description": "",
+      "status": "",
+      "file": "arona-team-03.jpg"
+    },
+    {
+      "id": 34,
+      "kind": "media",
+      "title": "حضور در المپیک فناوری ۲۰۲۶",
+      "category": "events",
+      "description": "",
+      "status": "",
+      "file": "arona-olympics-01.jpg"
+    },
+    {
+      "id": 35,
+      "kind": "media",
+      "title": "رقابت‌های رباتیک",
+      "category": "events",
+      "description": "",
+      "status": "",
+      "file": "arona-olympics-02.jpg"
+    },
+    {
+      "id": 36,
+      "kind": "media",
+      "title": "تصویر گروهی در رویداد فناوری",
+      "category": "events",
+      "description": "",
+      "status": "",
+      "file": "arona-olympics-03.jpg"
+    },
+    {
+      "id": 37,
+      "kind": "media",
+      "title": "قاب یادبود فینالیست‌های المپیک فناوری",
+      "category": "events",
+      "description": "",
+      "status": "",
+      "file": "arona-olympics-04.jpg"
+    },
+    {
+      "id": 38,
+      "kind": "media",
+      "title": "یادگاری المپیک فناوری ۲۰۲۶",
+      "category": "events",
+      "description": "",
+      "status": "",
+      "file": "arona-olympics-05.jpg"
     }
   ]
 }
